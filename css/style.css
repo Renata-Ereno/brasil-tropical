@@ -475,4 +475,100 @@
     background: #1e04b4;
     color: #ffffff;
 }
+html, body {
+    overflow-x: hidden;
+    max-width: 100%;
+}
 
+/* Bloquinhos azuis dos horários no roteiro */
+.badge-info-roteiro {
+    background-color: #e8f0fe;
+    color: #1d4ed8;
+    padding: 3px 10px;
+    border-radius: 40px;
+    font-size: 0.65rem;
+    font-weight: 500;
+    display: inline-block;
+}
+
+/* Texto abaixo da linha */
+.info-extra-roteiro p {
+    font-size: 0.75rem;
+    color: #4b5563;
+}
+
+.info-extra-roteiro strong {
+    color: #142334;
+}
+/* Aproxima os 2 risquinhos nos títulos h2 (um no meio e outro mais embaixo) */
+h2.section-title::before {
+    top: 50% !important;       /* deixa o risquinho menor no meio */
+    bottom: auto !important;
+}
+
+h2.section-title::after {
+    top: 72% !important;       /* deixa o risquinho maior logo abaixo */
+    bottom: auto !important;
+}
+/* Deixa os cards de serviços menores e mais compactos */
+.service-item .p-4 {
+    padding: 14px !important; /* diminui o espaço branco interno */
+}
+
+.service-item i {
+    font-size: 1rem !important; /* diminui o tamanho do ícone azul (antes era 3x) */
+    margin-bottom: 12px !important;
+}
+
+.service-item h5 {
+    font-size: .95rem !important; /* diminui o título */
+    margin-bottom: 6px !important;
+}
+
+.service-item p {
+    font-size: 0.75rem !important; /* diminui o texto */
+    margin-bottom: 0 !important;
+}
+
+/* Deixa todos os quadrados exatamente da mesma altura */
+.service-item {
+    height: 100% !important;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start; /* mantém os ícones alinhados no topo */
+}
+
+.service-item .p-4 {
+    padding: 20px 16px !important;
+}
+
+.service-item i {
+    font-size: 1.8rem !important;
+    margin-bottom: 10px !important;
+}
+
+/* Estilo clean para o FAQ (Perguntas Frequentes) */
+.faq-accordion .accordion-item {
+    border: 1px solid #e2e8f0;
+    border-radius: 8px !important;
+    margin-bottom: 12px;
+    overflow: hidden;
+}
+
+.faq-accordion .accordion-button {
+    font-weight: 600;
+    color: #142334;
+    background-color: #ffffff;
+    box-shadow: none !important;
+}
+
+.faq-accordion .accordion-button:not(.collapsed) {
+    color: #1d4ed8;
+    background-color: #e8f0fe;
+}
+
+.faq-accordion .accordion-body {
+    color: #4b5563;
+    font-size: 0.95rem;
+    line-height: 1.6;
+}

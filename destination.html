@@ -58,7 +58,7 @@
                     <a href="about.html" class="nav-item nav-link">Sobre</a>
                     <a href="destination.html" class="nav-item nav-link active">Passeios</a>
                     <a href="service.html" class="nav-item nav-link">Acomodações</a>
-                    <a href="contact.html" class="nav-item nav-link">Contato</a>
+                    <a href="contact.html" class="nav-item nav-link">Contato/FAQ</a>
                 </div>
             </div>
         </nav>
@@ -80,19 +80,18 @@
 
 
    <!-- Roteiros Start -->
-<div class="container-xxl py-5">
+<div id="roteiros" class="container-xxl py-5">
     <div class="container">
         <div class="text-center wow fadeInUp" data-wow-delay="0.1s">
             <h6 class="section-title bg-white text-center text-primary px-3">Passeios</h6>
             <h1 class="mb-5">Nossos Roteiros</h1>
         </div>
 
-        
         <!-- ROTEIRO 1 (Texto na Esquerda / Carrossel na Direita) -->
         <div class="row g-5 align-items-center mb-5 mt-4">
             <div class="col-lg-6 wow fadeInUp order-2 order-lg-1" data-wow-delay="0.1s">
                 <h6 class="section-title bg-white text-start text-primary pe-3">Roteiro 1</h6>
-                <h2 class="mb-4">Roteiro<span class="text-primary">Ilhas do Norte</span></h2>
+                <h2 class="mb-4">Roteiro <span class="text-primary">Ilhas do Norte</span></h2>
                 <p class="mb-4">Roteiro com desembarque na Ilha dos Porcos e desembarque na Ilha do Prumirim.</p>
                 <div class="row gy-2 gx-4 mb-4">
                     <div class="col-sm-6">
@@ -111,33 +110,51 @@
                         <p class="mb-0"><i class="fa fa-arrow-right text-primary me-2"></i>Passada Panorâmica na Praia do Cedro Pra Fotos</p>
                     </div>
                 </div>
-              <a class="btn btn-primary py-3 px-5 mt-2" href="https://wa.me/5512XXXXXXXXX?text=Ol%C3%A1!%20Fiquei%20interessado%20no%20Roteiro%202" target="_blank" rel="noopener">Reservar pelo WhatsApp</a>
+
+                <!-- Bloquinhos azuis (etiquetas) -->
+                <div class="d-flex flex-wrap gap-2 mt-3 mb-2">
+                    <span class="badge-info-roteiro">Check-in: 09:00</span>
+                    <span class="badge-info-roteiro">Embarque: 09:30</span>
+                    <span class="badge-info-roteiro">Retorno: 17:00</span>
+                    <span class="badge-info-roteiro">Saída: Praia do Itaguá</span>
+                </div>
+
+                <!-- Linha divisória fina -->
+                <hr class="my-3" style="border-top: 1px solid #e2e8f0; opacity: 1;">
+
+                <!-- Informações abaixo da linha -->
+                <div class="info-extra-roteiro">
+                    <p class="mb-1"><strong>Crianças:</strong> 0 a 3 anos - Grátis | 4 a 8 anos - meia entrada</p>
+                    <p class="mb-1"><strong>Embarcação:</strong> Churrasco e bebidas cobrados à parte</p>
+                </div>
+
+                <a class="btn btn-primary py-2 px-4 mt-2" href="https://wa.me/5511973283956?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20o%20passeio%20Roteiro%20Ilhas%20do%20Norte." target="_blank" rel="noopener">Agendar passeio</a>
             </div>
 
             <div class="col-lg-6 wow fadeInUp order-1 order-lg-2" data-wow-delay="0.3s">
-                <div id="carouselRoteiro2" class="carousel slide rounded overflow-hidden shadow-sm" data-bs-ride="carousel">
+                <div id="carouselRoteiro1" class="carousel slide rounded overflow-hidden shadow-sm" data-bs-ride="carousel">
                     <div class="carousel-inner">
                         <div class="carousel-item active">
-                            <img src="img/destination-4.jpg" class="d-block w-100" alt="Roteiro 2 - Foto 1" style="height: 380px; object-fit: cover;">
+                            <img src="img/destination-4.jpg" class="d-block w-100" alt="Roteiro 1 - Foto 1" style="height: 480px; object-fit: cover;">
                         </div>
                         <div class="carousel-item">
-                            <img src="img/destination-2.jpg" class="d-block w-100" alt="Roteiro 2 - Foto 2" style="height: 380px; object-fit: cover;">
+                            <img src="img/destination-2.jpg" class="d-block w-100" alt="Roteiro 1 - Foto 2" style="height: 480px; object-fit: cover;">
                         </div>
                         <div class="carousel-item">
-                            <img src="img/destination-6.jpg" class="d-block w-100" alt="Roteiro 2 - Foto 3" style="height: 380px; object-fit: cover;">
+                            <img src="img/destination-6.jpg" class="d-block w-100" alt="Roteiro 1 - Foto 3" style="height: 480px; object-fit: cover;">
                         </div>
                         <div class="carousel-item">
-                            <img src="img/destination-7.jpg" class="d-block w-100" alt="Roteiro 2 - Foto 3" style="height: 380px; object-fit: cover;">
+                            <img src="img/destination-7.jpg" class="d-block w-100" alt="Roteiro 1 - Foto 4" style="height: 480px; object-fit: cover;">
                         </div>
-                         <div class="carousel-item">
-                            <img src="img/destination-3.jpg" class="d-block w-100" alt="Roteiro 2 - Foto 3" style="height: 380px; object-fit: cover;">
+                        <div class="carousel-item">
+                            <img src="img/destination-3.jpg" class="d-block w-100" alt="Roteiro 1 - Foto 5" style="height: 480px; object-fit: cover;">
                         </div>
                     </div>
-                    <button class="carousel-control-prev" type="button" data-bs-target="#carouselRoteiro2" data-bs-slide="prev">
+                    <button class="carousel-control-prev" type="button" data-bs-target="#carouselRoteiro1" data-bs-slide="prev">
                         <span class="carousel-control-prev-icon" aria-hidden="true"></span>
                         <span class="visually-hidden">Anterior</span>
                     </button>
-                    <button class="carousel-control-next" type="button" data-bs-target="#carouselRoteiro2" data-bs-slide="next">
+                    <button class="carousel-control-next" type="button" data-bs-target="#carouselRoteiro1" data-bs-slide="next">
                         <span class="carousel-control-next-icon" aria-hidden="true"></span>
                         <span class="visually-hidden">Próximo</span>
                     </button>
@@ -148,26 +165,26 @@
         <!-- ROTEIRO 2 (Carrossel na Esquerda / Texto na Direita) -->
         <div class="row g-5 align-items-center mb-5">
             <div class="col-lg-6 wow fadeInUp" data-wow-delay="0.1s">
-                <div id="carouselRoteiro1" class="carousel slide rounded overflow-hidden shadow-sm" data-bs-ride="carousel">
+                <div id="carouselRoteiro2" class="carousel slide rounded overflow-hidden shadow-sm" data-bs-ride="carousel">
                     <div class="carousel-inner">
                         <div class="carousel-item active">
-                            <img src="img/destination-1.jpg" class="d-block w-100" alt="Roteiro 1 - Foto 1" style="height: 380px; object-fit: cover;">
+                            <img src="img/destination-1.jpg" class="d-block w-100" alt="Roteiro 2 - Foto 1" style="height: 480px; object-fit: cover;">
                         </div>
                         <div class="carousel-item">
-                            <img src="img/destination-2.jpg" class="d-block w-100" alt="Roteiro 1 - Foto 2" style="height: 380px; object-fit: cover;">
+                            <img src="img/destination-2.jpg" class="d-block w-100" alt="Roteiro 2 - Foto 2" style="height: 480px; object-fit: cover;">
                         </div>
                         <div class="carousel-item">
-                            <img src="img/destination-4.jpg" class="d-block w-100" alt="Roteiro 1 - Foto 3" style="height: 380px; object-fit: cover;">
+                            <img src="img/destination-4.jpg" class="d-block w-100" alt="Roteiro 2 - Foto 3" style="height: 480px; object-fit: cover;">
                         </div>
                         <div class="carousel-item">
-                            <img src="img/destination-5.jpg" class="d-block w-100" alt="Roteiro 1 - Foto 3" style="height: 380px; object-fit: cover;">
+                            <img src="img/destination-5.jpg" class="d-block w-100" alt="Roteiro 2 - Foto 4" style="height: 480px; object-fit: cover;">
                         </div>
                     </div>
-                    <button class="carousel-control-prev" type="button" data-bs-target="#carouselRoteiro1" data-bs-slide="prev">
+                    <button class="carousel-control-prev" type="button" data-bs-target="#carouselRoteiro2" data-bs-slide="prev">
                         <span class="carousel-control-prev-icon" aria-hidden="true"></span>
                         <span class="visually-hidden">Anterior</span>
                     </button>
-                    <button class="carousel-control-next" type="button" data-bs-target="#carouselRoteiro1" data-bs-slide="next">
+                    <button class="carousel-control-next" type="button" data-bs-target="#carouselRoteiro2" data-bs-slide="next">
                         <span class="carousel-control-next-icon" aria-hidden="true"></span>
                         <span class="visually-hidden">Próximo</span>
                     </button>
@@ -189,59 +206,41 @@
                         <p class="mb-0"><i class="fa fa-arrow-right text-primary me-2"></i>Parada Panorâmica na Ilha da Rachada Pra Fotos</p>
                     </div>
                     <div class="col-sm-6">
-                        <p class="mb-0"><i class="fa fa-arrow-right text-primary me-2"></i>Parada Panorâmica na Ilha rapada Pra Fotos</p>
+                        <p class="mb-0"><i class="fa fa-arrow-right text-primary me-2"></i>Parada Panorâmica na Ilha Rapada Pra Fotos</p>
                     </div>
                 </div>
-               <a class="btn btn-primary py-3 px-5 mt-2" href="https://wa.me/5512XXXXXXXXX?text=Ol%C3%A1!%20Fiquei%20interessado%20no%20Roteiro%202" target="_blank" rel="noopener">Reservar pelo WhatsApp</a>
+
+                <!-- Bloquinhos azuis (etiquetas) -->
+                <div class="d-flex flex-wrap gap-2 mt-3 mb-2">
+                    <span class="badge-info-roteiro">Check-in: 09:00</span>
+                    <span class="badge-info-roteiro">Embarque: 09:30</span>
+                    <span class="badge-info-roteiro">Retorno: 17:00</span>
+                    <span class="badge-info-roteiro">Saída: Praia do Itaguá</span>
+                </div>
+
+                <!-- Linha divisória fina -->
+                <hr class="my-3" style="border-top: 1px solid #e2e8f0; opacity: 1;">
+
+                <!-- Informações abaixo da linha -->
+                <div class="info-extra-roteiro">
+                    <p class="mb-1"><strong>Crianças:</strong> 0 a 3 anos - Grátis | 4 a 8 anos - meia entrada</p>
+                    <p class="mb-1"><strong>Embarcação:</strong> Churrasco e bebidas cobrados à parte</p>
+                </div>
+
+                <a class="btn btn-primary py-2 px-4 mt-2" href="https://wa.me/5511973283956?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20o%20passeio%20Roteiro%20Ilha%20das%20Couves." target="_blank" rel="noopener">Agendar passeio</a>
             </div>
         </div>
 
-
-        <!-- ROTEIRO 3 (Carrossel na Esquerda / Texto na Direita) -->
+        <!-- ROTEIRO 3 (Texto na Esquerda / Carrossel na Direita) -->
         <div class="row g-5 align-items-center mt-4">
-            <div class="col-lg-6 wow fadeInUp" data-wow-delay="0.1s">
-                <div id="carouselRoteiro3" class="carousel slide rounded overflow-hidden shadow-sm" data-bs-ride="carousel">
-                    <div class="carousel-inner">
-                        <div class="carousel-item active">
-                            <img src="img/lancha.jpg" class="d-block w-100" alt="Foto da Lancha" style="height: 380px; object-fit: cover;">
-                        </div>
-                        <div class="carousel-item">
-                            <img src="img/destination-1.jpg" class="d-block w-100" alt="Roteiro 3 - Foto 2" style="height: 380px; object-fit: cover;">
-                        </div>
-                        <div class="carousel-item">
-                            <img src="img/destination-2.jpg" class="d-block w-100" alt="Roteiro 3 - Foto 3" style="height: 380px; object-fit: cover;">
-                        </div>
-                        <div class="carousel-item">
-                            <img src="img/destination-3.jpg" class="d-block w-100" alt="Roteiro 3 - Foto 3" style="height: 380px; object-fit: cover;">
-                        </div>
-                        <div class="carousel-item">
-                            <img src="img/destination-4.jpg" class="d-block w-100" alt="Roteiro 3 - Foto 3" style="height: 380px; object-fit: cover;">
-                        </div>
-                        <div class="carousel-item">
-                            <img src="img/destination-6.jpg" class="d-block w-100" alt="Roteiro 3 - Foto 3" style="height: 380px; object-fit: cover;">
-                        </div>
-                        <div class="carousel-item">
-                            <img src="img/destination-8.jpg" class="d-block w-100" alt="Roteiro 3 - Foto 3" style="height: 380px; object-fit: cover;">
-                        </div>
-                    </div>
-                    <button class="carousel-control-prev" type="button" data-bs-target="#carouselRoteiro3" data-bs-slide="prev">
-                        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
-                        <span class="visually-hidden">Anterior</span>
-                    </button>
-                    <button class="carousel-control-next" type="button" data-bs-target="#carouselRoteiro3" data-bs-slide="next">
-                        <span class="carousel-control-next-icon" aria-hidden="true"></span>
-                        <span class="visually-hidden">Próximo</span>
-                    </button>
-                </div>
-            </div>
-
-            <div class="col-lg-6 wow fadeInUp" data-wow-delay="0.3s">
+            <!-- TEXTO NA ESQUERDA -->
+            <div class="col-lg-6 wow fadeInUp order-2 order-lg-1" data-wow-delay="0.1s">
                 <h6 class="section-title bg-white text-start text-primary pe-3">Roteiro 3</h6>
                 <h2 class="mb-4">Passeio <span class="text-primary">de Lancha</span></h2>
                 <p class="mb-4">Passeio de lancha com desembarque na Ilha do Prumirim e Praia do Engenho.</p>
                 <div class="row gy-2 gx-4 mb-4">
                     <div class="col-sm-6">
-                        <p class="mb-0"><i class="fa fa-arrow-right text-primary me-2"></i>Ilha das couves para nadar nas piscinas naturais por 20 minutos </p>
+                        <p class="mb-0"><i class="fa fa-arrow-right text-primary me-2"></i>Ilha das Couves para nadar nas piscinas naturais por 20 minutos</p>
                     </div>
                     <div class="col-sm-6">
                         <p class="mb-0"><i class="fa fa-arrow-right text-primary me-2"></i>Ilha do Prumirim 1 hora e meia de desembarque</p>
@@ -256,12 +255,189 @@
                         <p class="mb-0"><i class="fa fa-arrow-right text-primary me-2"></i>Praia do Engenho com desembarque de 2 horas e meia</p>
                     </div>
                 </div>
-               <a class="btn btn-primary py-3 px-5 mt-2" href="https://wa.me/5512XXXXXXXXX?text=Ol%C3%A1!%20Fiquei%20interessado%20no%20Roteiro%203" target="_blank" rel="noopener">Reservar pelo WhatsApp</a>
+
+                <!-- Bloquinhos azuis (etiquetas) -->
+                <div class="d-flex flex-wrap gap-2 mt-3 mb-2">
+                    <span class="badge-info-roteiro">Check-in: 10:00</span>
+                    <span class="badge-info-roteiro">Embarque: 10:30</span>
+                    <span class="badge-info-roteiro">Retorno: 16:30</span>
+                    <span class="badge-info-roteiro">Saída: Praia do Itaguá</span>
+                </div>
+
+                <!-- Linha divisória fina -->
+                <hr class="my-3" style="border-top: 1px solid #e2e8f0; opacity: 1;">
+
+                <!-- Informações abaixo da linha -->
+                <div class="info-extra-roteiro">
+                    <p class="mb-1"><strong>Crianças:</strong> 0 a 3 anos - Grátis | 4 a 8 anos - meia entrada</p>
+                    <p class="mb-1"><strong>Embarcação:</strong> Churrasco no frete é pago à parte</p>
+                </div>
+
+                <a class="btn btn-primary py-2 px-4 mt-2" href="https://wa.me/5511973283956?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20o%20Passeio%20de%20Lancha." target="_blank" rel="noopener">Agendar passeio</a>
+            </div>
+
+            <!-- CARROSSEL NA DIREITA -->
+            <div class="col-lg-6 wow fadeInUp order-1 order-lg-2" data-wow-delay="0.3s">
+                <div id="carouselRoteiro3" class="carousel slide rounded overflow-hidden shadow-sm" data-bs-ride="carousel">
+                    <div class="carousel-inner">
+                        <div class="carousel-item active">
+                            <img src="img/lancha.jpg" class="d-block w-100" alt="Foto da Lancha" style="height: 480px; object-fit: cover;">
+                        </div>
+                        <div class="carousel-item">
+                            <img src="img/destination-1.jpg" class="d-block w-100" alt="Roteiro 3 - Foto 2" style="height: 480px; object-fit: cover;">
+                        </div>
+                        <div class="carousel-item">
+                            <img src="img/destination-2.jpg" class="d-block w-100" alt="Roteiro 3 - Foto 3" style="height: 480px; object-fit: cover;">
+                        </div>
+                        <div class="carousel-item">
+                            <img src="img/destination-3.jpg" class="d-block w-100" alt="Roteiro 3 - Foto 4" style="height: 480px; object-fit: cover;">
+                        </div>
+                        <div class="carousel-item">
+                            <img src="img/destination-4.jpg" class="d-block w-100" alt="Roteiro 3 - Foto 5" style="height: 480px; object-fit: cover;">
+                        </div>
+                        <div class="carousel-item">
+                            <img src="img/destination-6.jpg" class="d-block w-100" alt="Roteiro 3 - Foto 6" style="height: 480px; object-fit: cover;">
+                        </div>
+                        <div class="carousel-item">
+                            <img src="img/destination-8.jpg" class="d-block w-100" alt="Roteiro 3 - Foto 7" style="height: 480px; object-fit: cover;">
+                        </div>
+                    </div>
+                    <button class="carousel-control-prev" type="button" data-bs-target="#carouselRoteiro3" data-bs-slide="prev">
+                        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                        <span class="visually-hidden">Anterior</span>
+                    </button>
+                    <button class="carousel-control-next" type="button" data-bs-target="#carouselRoteiro3" data-bs-slide="next">
+                        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                        <span class="visually-hidden">Próximo</span>
+                    </button>
+                </div>
             </div>
         </div>
     </div>
 </div>
 <!-- Roteiros End -->
+
+<!-- Service Start -->
+    <div class="container-fluid py-5">
+        <div class="container">
+            <div class="text-center wow fadeInUp" data-wow-delay="0.1s">
+                <h6 class="section-title bg-white text-center text-primary px-3">A Bordo</h6>
+                <h1 class="mb-5">Comodidades e Segurança</h1>
+            </div>
+            <div class="row g-4">
+                <div class="col-lg-3 col-sm-4 wow fadeInUp" data-wow-delay="0.3s">
+                    <div class="service-item rounded pt-3">
+                        <div class="p-4">
+                        <i class="fa fa-3x fa-life-ring text-primary mb-4"></i>
+                        <h5>Segurança a Bordo</h5>
+                        <p>Embarcações regularizadas, coletes salva-vidas e marinheiros experientes que conhecem toda a costa.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-sm-4 wow fadeInUp" data-wow-delay="0.5s">
+                    <div class="service-item rounded pt-3">
+                        <div class="p-4">
+                        <i class="fa fa-3x fa-comments text-primary mb-4"></i>
+                        <h5>Reserva pelo WhatsApp</h5>
+                         <p>Atendimento rápido e direto para tirar dúvidas, consultar disponibilidade e garantir sua vaga.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-sm-4 wow fadeInUp" data-wow-delay="0.7s">
+                    <div class="service-item rounded pt-3">
+                        <div class="p-4">
+                        <i class="fa fa-3x fa-map-marked-alt text-primary mb-4"></i>
+                        <h5>Ilhas Paradisíacas</h5>
+                        <p>Paradas nos pontos mais bonitos do lado norte, como Ilha das Couves e Ilha do Prumirim.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-sm-4 wow fadeInUp" data-wow-delay="0.1s">
+                    <div class="service-item rounded pt-3">
+                        <div class="p-4">
+                        <i class="fa fa-2x fa-utensils text-primary mb-3"></i>
+                        <h5>Serviço de Bordo</h5>
+                        <p>Bebidas e churrasco disponíveis para a compra.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-sm-4 wow fadeInUp" data-wow-delay="0.1s">
+                    <div class="service-item rounded pt-3">
+                        <div class="p-4">
+                        <i class="fa fa-3x fa-water text-primary mb-4"></i>
+                        <h5>Máscara de Snorkel</h5>
+                        <p>Máscaras de snorkel disponível para a compra.</p>
+                        </div>
+                    </div>
+                </div>
+                 <div class="col-lg-3 col-sm-4 wow fadeInUp" data-wow-delay="0.1s">
+                    <div class="service-item rounded pt-3">
+                        <div class="p-4">
+                        <i class="fa fa-3x fa-snowflake text-primary mb-4"></i>
+                        <h5>Traga seu Cooler</h5>
+                        <p>Nossa embarcação autoriza você a trazer seu cooler para manter as bebidas geladas durante o passeio.</p>
+                        </div>
+                    </div>
+                </div>
+                 <div class="col-lg-3 col-sm-4 wow fadeInUp" data-wow-delay="0.1s">
+                    <div class="service-item rounded pt-3">
+                        <div class="p-4">
+                        <i class="fa fa-3x fa-parking text-primary mb-4"></i>
+                        <h5>Estacionamento</h5>
+                        <p>Estacionamento disponível na rua próximo ao embarque que nao paga área azul para maior conveniência.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-sm-4 wow fadeInUp" data-wow-delay="0.1s">
+                    <div class="service-item rounded pt-3">
+                        <div class="p-4">
+                        <i class="fa fa-3x fa-restroom text-primary mb-4"></i>
+                        <h5>Banheiro a Bordo</h5>
+                        <p>Mais conforto e tranquilidade durante todo o passeio para famílias, crianças e grupos.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-sm-4 wow fadeInUp" data-wow-delay="0.3s">
+                    <div class="service-item rounded pt-3">
+                        <div class="p-4">
+                        <i class="fa fa-3x fa-swimmer text-primary mb-4"></i>
+                        <h5>Flutuadores Inclusos</h5>
+                        <p>Disponibilizamos macarrões e flutuadores para você curtir as paradas de mergulho sem preocupação.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-sm-4 wow fadeInUp" data-wow-delay="0.5s">
+                    <div class="service-item rounded pt-3">
+                       <div class="p-4">
+                        <i class="fa fa-3x fa-check-circle text-primary mb-4"></i>
+                        <h5>Desembarque Autorizado</h5>
+                        <p>Embarcação credenciada com desembarque autorizado na Ilha das Couves pela Fundação Florestal.</p>
+                        </div>
+                    </div>
+                </div>
+                 <div class="col-lg-3 col-sm-4 wow fadeInUp" data-wow-delay="0.1s">
+                    <div class="service-item rounded pt-3">
+                        <div class="p-4">
+                        <i class="fa fa-3x fa-medkit text-primary mb-4"></i>
+                        <h5>Kit Primeiros Socorros</h5>
+                        <p>Kit com materiais para primeiros socorros para maior segurança.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-sm-4 wow fadeInUp" data-wow-delay="0.1s">
+                    <div class="service-item rounded pt-3">
+                        <div class="p-4">
+                        <i class="fa fa-3x fa-anchor text-primary mb-4"></i>
+                        <h5>Marinheiros de Confiança</h5>
+                        <p>Nossos marinheiros são experientes e habilitados pela Marinha para garantir sua segurança durante o passeio.</p>
+                        </div>
+                    </div>
+                </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Service End -->
         
 <!-- Curiosidades das Ilhas Start -->
 <div class="container-xxl py-5">
@@ -342,6 +518,8 @@
     </div>
 </div>
 <!-- Curiosidades das Ilhas End -->
+
+
  <!-- Footer Start -->
 <div class="footer-onda-wrapper mt-5">
     <!-- Onda no topo -->
